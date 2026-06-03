@@ -1,9 +1,12 @@
 from fastapi import FastAPI, UploadFile, File
 import shutil
 import os
-from backend.pupil import detect_pupil
+from .pupil import detect_pupil
+from .database import init_db
 
 app = FastAPI()
+
+init_db()
 
 
 @app.get("/")
