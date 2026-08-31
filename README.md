@@ -1,6 +1,6 @@
 # 🧠 Smart Pupillometry System
 
-An AI-powered pupillometry and eye triage system developed using OpenCV, FastAPI, and Streamlit for preliminary pupil analysis and healthcare-oriented triage support.
+A pupillometry and eye triage system developed using OpenCV, FastAPI, and Streamlit for preliminary pupil analysis and healthcare-oriented triage support.
 
 ---
 
